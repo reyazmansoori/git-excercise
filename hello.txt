@@ -1,2 +1,4 @@
 hello Git!
-this is the 1st line
+this is the 1st line.
+2nd line added in feature1 branch
+
