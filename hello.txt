@@ -1,5 +1,4 @@
 creataing new file
-<<<<<<< HEAD
 adding new line
 added some changes only in remote repo
 added somc hanges in local repo
